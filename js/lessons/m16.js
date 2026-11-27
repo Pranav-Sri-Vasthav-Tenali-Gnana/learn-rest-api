@@ -94,7 +94,7 @@ export default {
       c: ['tip', 'Include the order version in events so consumers can ignore stale, out-of-order updates.'],
       add: ['ev'], f: [['c', 'api', 'acc2'], ['api', 'db', 'good'], ['db', 'ev', 'acc2', 'outbox → events']], m: ['0', '0', '0', '+none'] },
     { tag: 'CASE', n: 'Edit race', h: 'Case: cancel arrives as the kitchen accepts',
-      p: ['The customer cancels at 12:00:00.100; the restaurant accepts at 12:00:00.120. Both read state `placed`. With a conditional update (`… SET status='cancelled' WHERE id=? AND status IN ('placed','accepted')` vs `… SET status='preparing' WHERE status='accepted'`), exactly one transition wins and the other gets 409 with the new state.', ''],
+      p: ['The customer cancels at 12:00:00.100; the restaurant accepts at 12:00:00.120. Both read state `placed`. With a conditional update (`… SET status="cancelled" WHERE id=? AND status IN ("placed","accepted")` vs `… SET status="preparing" WHERE status="accepted"`), exactly one transition wins and the other gets 409 with the new state.', ''],
       c: ['warn', 'State transitions are concurrent writes. Make each one a conditional update on the expected current state.'] },
     { tag: 'RECAP', n: 'Recap', h: 'Recap: orders API',
       table: [['Decision', 'Choice'], ['Resources', 'carts, orders (items embedded, prices snapshotted)'], ['Lifecycle', 'Explicit state machine, 409 on invalid'], ['Transitions', 'Action resources with role checks'], ['Create', 'Idempotency key, cart converted in tx'], ['Stock', 'Atomic conditional decrement'], ['Integration', 'Outbox → events, webhooks, SSE']],
