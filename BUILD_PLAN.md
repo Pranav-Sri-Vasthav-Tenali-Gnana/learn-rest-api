@@ -29,8 +29,8 @@ REST API course (sister of learn-ai-engineering). 77 lessons, 16 modules (see js
 Run `node tools/check.mjs` to list missing lessons per module.
 - [x] m01-m06
 - [x] m07-m08 written (compact, 4-6 steps)
-- [x] m09-m15 detailed
-- [ ] m16 capstone lessons: DETAILED, 8-11 steps each like learn-ai-engineering js/lessons/m04.js rag-pipeline (user asked for detailed lessons, 27 Nov)
+- [x] m09-m16 detailed
+
 - [ ] Expand m01-m08 lessons to 8-11 detailed steps each (user request)
 - [ ] js/playground.js (HTTP request simulator, status-code explorer) and js/lab.js (API design lab)
 - [ ] README, live URL checked: https://pranav-sri-vasthav-tenali-gnana.github.io/learn-rest-api/
