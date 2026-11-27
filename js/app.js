@@ -143,7 +143,7 @@ function renderStep(instantPrev = false) {
   $('#stepPanel').innerHTML = `
     <div class="step-top"><span>STEP ${i + 1} / ${L.steps.length}</span><span class="tag ${s.tag}">${s.tag}</span></div>
     <h2>${md(s.h)}</h2>
-    ${(s.p || []).map(p => `<p>${md(p)}</p>`).join('')}
+    ${(s.p || []).filter(Boolean).map(p => `<p>${md(p)}</p>`).join('')}
     ${s.table ? `<table class="rtable"><tr>${s.table[0].map(h => `<th>${md(h)}</th>`).join('')}</tr>${s.table.slice(1).map(r => `<tr>${r.map(c => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</table>` : ''}
     ${s.notes ? `<div class="foot">${s.notes.map(md).join('<br>')}</div>` : ''}
     ${s.c ? `<div class="callout ${s.c[0]}"><span class="ci">${callIco[s.c[0]]}</span><div><small>${callName[s.c[0]]}</small>${md(s.c[1])}</div></div>` : ''}
