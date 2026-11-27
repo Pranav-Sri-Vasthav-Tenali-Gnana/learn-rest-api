@@ -32,5 +32,5 @@ Run `node tools/check.mjs` to list missing lessons per module.
 - [x] m09-m16 detailed
 
 - [ ] Expand m01-m08 lessons to 8-11 detailed steps each (user request)
-- [ ] js/playground.js (HTTP request simulator, status-code explorer) and js/lab.js (API design lab)
-- [ ] README, live URL checked: https://pranav-sri-vasthav-tenali-gnana.github.io/learn-rest-api/
+- [x] js/playground.js and js/lab.js
+- [x] README, live URL checked: https://pranav-sri-vasthav-tenali-gnana.github.io/learn-rest-api/
